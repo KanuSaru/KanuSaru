@@ -1,6 +1,6 @@
 # Kanu
 
-I'm Erick, a Systems Engineering student in Barranquilla, Colombia. I study medical images and make small things for myself. Newest first:
+I'm Erick Donado, a Systems Engineering student in Barranquilla, Colombia. I study medical images and make small things for myself. More on [my website](https://erickdonado.com). Newest first:
 
 **next**
 - Test how medical imaging models hold up on low-quality scans and older equipment. A model can look great on paper and behave very differently in a real clinic.
@@ -8,7 +8,8 @@ I'm Erick, a Systems Engineering student in Barranquilla, Colombia. I study medi
 **now**
 - Finishing my degree.
 - Running [frostvale-sql](https://github.com/KanuSaru/frostvale-sql), a SQL competition that opens every December.
-- Keeping [dither-moon](https://github.com/KanuSaru/dither-moon) and [my website](https://github.com/KanuSaru/home) alive.
+- Keeping [Learn ML](https://erickdonado.com/learn/), a free route into machine learning, up to date.
+- Making small tools for personal sites: [dither-moon](https://github.com/KanuSaru/dither-moon), [dither-player](https://github.com/KanuSaru/dither-player), [dither-model](https://github.com/KanuSaru/dither-model), [still-breathing](https://github.com/KanuSaru/still-breathing) and [leave-a-mark](https://github.com/KanuSaru/leave-a-mark).
 
 **2026**
 - Published a [journal article](https://doi.org/10.22490/25394088.10453) on breast cancer segmentation in ultrasound images.
@@ -27,4 +28,5 @@ I'm Erick, a Systems Engineering student in Barranquilla, Colombia. I study medi
 **2023**
 - Started studying Systems Engineering.
 
-[LinkedIn](https://www.linkedin.com/in/erickdonado/)
+[Website](https://erickdonado.com) · [LinkedIn](https://www.linkedin.com/in/erickdonado/) · [ORCID](https://orcid.org/0009-0008-5752-3255)
+
