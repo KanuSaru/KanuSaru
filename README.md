@@ -13,7 +13,7 @@ I'm Erick Donado, a Systems Engineering student in Barranquilla, Colombia. I stu
 
 **2026**
 - Published a [journal article](https://doi.org/10.22490/25394088.10453) on breast cancer segmentation in ultrasound images.
-- Presented work on how language models represent Afro-Colombian people.
+- Presented work on how language models represent Afro-Colombian people, and built an [audit](https://github.com/KanuSaru/afrocolombian-ai-bias) that measures it.
 - Rebuilt machine learning from scratch in C.
 - Made [living-dex-planner](https://github.com/KanuSaru/living-dex-planner).
 
