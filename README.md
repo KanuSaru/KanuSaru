@@ -12,7 +12,7 @@ I'm Erick Donado, a Systems Engineering student in Barranquilla, Colombia. I stu
 - Making small tools for personal sites: [dither-moon](https://github.com/KanuSaru/dither-moon), [dither-player](https://github.com/KanuSaru/dither-player), [dither-model](https://github.com/KanuSaru/dither-model), [still-breathing](https://github.com/KanuSaru/still-breathing) and [leave-a-mark](https://github.com/KanuSaru/leave-a-mark).
 
 **2026**
-- Published a [journal article](https://doi.org/10.22490/25394088.10453) on breast cancer segmentation in ultrasound images.
+- Published a [journal article](https://doi.org/10.22490/25394088.10453) on breast cancer segmentation in ultrasound images, and re-ran the [model](https://github.com/KanuSaru/breast-ultrasound-unet) with a held-out test set.
 - Presented work on how language models represent Afro-Colombian people, and built an [audit](https://github.com/KanuSaru/afrocolombian-ai-bias) that measures it.
 - Rebuilt machine learning from scratch in C.
 - Made [living-dex-planner](https://github.com/KanuSaru/living-dex-planner).
