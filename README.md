@@ -23,7 +23,7 @@ I'm Erick Donado, a Systems Engineering student in Barranquilla, Colombia. I stu
 
 **2025**
 - Took the segmentation work to conferences across Colombia.
-- Competed in NASA Space Apps.
+- Global Nominee, NASA Space Apps Challenge.
 
 **2024**
 - Trained my first U-Net and published it as a [book chapter](https://doi.org/10.17081/r.book.2025.01.16118).
