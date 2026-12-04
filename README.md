@@ -4,7 +4,6 @@ I'm Erick Donado, a Systems Engineering student in Barranquilla, Colombia. I stu
 
 **next**
 - Test how medical imaging models hold up on low-quality scans and older equipment. A model can look great on paper and behave very differently in a real clinic.
-- Finish the [nnU-Net](https://github.com/MIC-DKFZ/nnUNet) baseline for my [U-Net](https://github.com/KanuSaru/breast-ultrasound-unet), to see how much of the remaining error comes from the data rather than the model.
 
 **now**
 - Finishing my degree.
@@ -13,7 +12,7 @@ I'm Erick Donado, a Systems Engineering student in Barranquilla, Colombia. I stu
 - Making small tools for personal sites: [dither-moon](https://github.com/KanuSaru/dither-moon), [dither-player](https://github.com/KanuSaru/dither-player), [dither-model](https://github.com/KanuSaru/dither-model), [still-breathing](https://github.com/KanuSaru/still-breathing) and [leave-a-mark](https://github.com/KanuSaru/leave-a-mark).
 
 **2026**
-- Published a [journal article](https://doi.org/10.22490/25394088.10453) on breast cancer segmentation in ultrasound images, and re-ran the [model](https://github.com/KanuSaru/breast-ultrasound-unet) with a held-out test set, then improved it from 0.65 to 0.79 Dice on the same split.
+- Published a [journal article](https://doi.org/10.22490/25394088.10453) on breast cancer segmentation in ultrasound images, and re-ran the [model](https://github.com/KanuSaru/breast-ultrasound-unet) with a held-out test set, then improved it from 0.65 to 0.79 Dice on the same split, slightly above an [nnU-Net](https://github.com/MIC-DKFZ/nnUNet) baseline (0.77).
 - Presented work on how language models represent Afro-Colombian people, and built an [audit](https://github.com/KanuSaru/afrocolombian-ai-bias) that measures it, with a first run on gpt-oss-120b.
 - Rebuilt machine learning from scratch in C.
 - Built [alacena](https://alacena.erickdonado.com) ([code](https://github.com/KanuSaru/alacena)), which suggests recipes using only what's in your kitchen (FastAPI and an LLM).
@@ -23,7 +22,7 @@ I'm Erick Donado, a Systems Engineering student in Barranquilla, Colombia. I stu
 
 **2025**
 - Took the segmentation work to conferences across Colombia.
-- Global Nominee, NASA Space Apps Challenge.
+- Named a Global Nominee at NASA Space Apps.
 
 **2024**
 - Trained my first U-Net and published it as a [book chapter](https://doi.org/10.17081/r.book.2025.01.16118).
